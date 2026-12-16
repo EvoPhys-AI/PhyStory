@@ -28,10 +28,12 @@ PhyStory is an egocentric interactive world model driven by hand and camera acti
 
 | Benchmark | Metric | PhyStory |
 |---|---|---:|
-| LotusTea-Bench | Memory Score | 67.04 |
-| WorldOracle Human Hand, 30 s | Score | 60.56 |
-| WorldOracle Human Hand, 2 min | Score | 50.51 |
-| WorldMemBench | Object geometry | 0.762 |
+| LotusTea-Bench (649 cases) | Memory Score | 73.68 |
+| WorldOracle Human Hand, Core (first 30 s) | Validation score | 60.02 |
+| WorldOracle Human Hand, Long (full episode) | Validation score | 48.97 |
+| WorldMemBench (745 videos) | Object geometry | 0.684 |
+
+We evaluated the same PhyStory checkpoint across all three benchmarks. Both WorldOracle scores come from our local evaluation on the same 20 single-view validation episodes.
 
 ## Release Plan
 
