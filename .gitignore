@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+/build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Compiled extensions & caches
+*.so
+*.pyd
+*.dylib
+*.o
+*.a
+*.cubin
+*.ptx
+*.fatbin
+.nv/
+triton_cache/
+
+# Model weights, datasets & run outputs
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+/checkpoints/
+/weights/
+/outputs/
+/logs/
+wandb/
+
+# Local secrets & environment
+.env
+.env.*
+!.env.example
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phystory"
+version = "1.0.0"
+description = "PhyStory: Persistent Chronological Memory and Real-Time Egocentric World Modeling (Inference Stack)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "EvoPhys Team" },
+]
+dependencies = [
+    "torch>=2.4.0",
+    "einops>=0.7.0",
+    "numpy>=1.24.0",
+    "Pillow>=10.0.0",
+    "safetensors>=0.4.3",
+    "huggingface_hub>=0.24.0",
+    "imageio>=2.34.0",
+    "imageio-ffmpeg>=0.5.1",
+    "tqdm>=4.66.0",
+    "typing_extensions>=4.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+text = [
+    "transformers>=4.44.0",
+    "ftfy>=6.2.0",
+]
+
+[project.urls]
+Homepage = "https://evophys.com/models/phystory/"
+Documentation = "https://evophys.com/research/phystory/"
+Repository = "https://github.com/EvoPhys-AI/PhyStory"
+
+[tool.setuptools.packages.find]
+include = ["phystory*", "diffsynth*"]
+
+[tool.setuptools.package-data]
+"phystory.kernels.cuda" = ["csrc/*.cu", "csrc/*.cuh", "csrc/*.cpp"]
+"diffsynth.models" = ["conditioning_cuda/*.cu"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
